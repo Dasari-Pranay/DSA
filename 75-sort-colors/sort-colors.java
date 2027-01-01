@@ -14,9 +14,9 @@ class Solution {
                 mid++;
             }
             else{
-                int swap = nums[mid];
+                
                 nums[mid] = nums[high];
-                nums[high] = swap;
+                nums[high] = 2;
                 high--;
             }
         }
