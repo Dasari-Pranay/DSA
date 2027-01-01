@@ -1,4 +1,3 @@
-```markdown
 # Data Structures & Algorithms
 
 <p align="center">
